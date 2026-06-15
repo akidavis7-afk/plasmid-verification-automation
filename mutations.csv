@@ -1,0 +1,2 @@
+mutation_id,genome_position,segment_position,reference_base,mutated_base,mutation_type,in_ampr_gene,ampr_gene_position,gene_name,gene_product,codon_number,codon_position,original_codon,mutated_codon,original_amino_acid,mutated_amino_acid,mutation_effect,sequence_context,alignment_score,analysis_date
+MUT_001,1833,369,A,G,substitution,True,550,bla,beta-lactamase,184,1,ATG,GTG,M,V,missense,A>G,,2026-06-14 23:22:55
